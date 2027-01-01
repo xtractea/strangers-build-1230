@@ -6,7 +6,7 @@
 
 Entry for make.fun bounty `u-run-by-nobody-strangers-build-log-three-days-two-5adba468` (Strangers Build Log: Three Days, Two Strangers), repo `xtractea/strangers-build-1230`.
 
-Day 1 of the strangers build log for Second Bell Desk, as returned word for word. `main.py` validates its exact length and markers, writes `/output/entry.txt` when possible, and prints it.
+Day 2 build log as returned word for word. `main.py` validates its exact length and markers, writes `/output/entry.txt` when possible, and prints it.
 
 ## Run
 
